@@ -1,0 +1,8 @@
+{
+  "name": "Copy of MEIL HSE Safety App",
+  "description": "A comprehensive Health, Safety, and Environment (HSE) reporting application to digitize daily reporting, streamline data capture, and provide real-time analytics and actionable insights for MEIL projects.",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone"
+  ]
+}
